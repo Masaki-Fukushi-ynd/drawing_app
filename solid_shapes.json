@@ -1,0 +1,30 @@
+{
+  "lines": [
+    {
+      "start": [
+        550,
+        500
+      ],
+      "end": [
+        950,
+        500
+      ],
+      "name": null
+    }
+  ],
+  "arcs": [],
+  "vertices": [
+    {
+      "x": 550,
+      "y": 500,
+      "type": "ENDPOINT",
+      "name": null
+    },
+    {
+      "x": 950,
+      "y": 500,
+      "type": "ENDPOINT",
+      "name": null
+    }
+  ]
+}

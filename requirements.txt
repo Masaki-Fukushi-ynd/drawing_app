@@ -1,0 +1,4 @@
+pygame>=2.5.0
+accessible_output2
+
+

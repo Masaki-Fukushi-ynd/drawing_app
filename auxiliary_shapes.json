@@ -1,0 +1,85 @@
+{
+  "lines": [
+    {
+      "start": [
+        750.0,
+        276.39320225002103
+      ],
+      "end": [
+        750.0,
+        723.606797749979
+      ],
+      "name": null
+    }
+  ],
+  "arcs": [
+    {
+      "center": [
+        950,
+        500
+      ],
+      "radius": 300,
+      "start_angle": -1.0600711495811639,
+      "end_angle": -1.0963133159192313,
+      "is_full_circle": false,
+      "clockwise": true,
+      "name": null
+    },
+    {
+      "center": [
+        550,
+        500
+      ],
+      "radius": 300,
+      "start_angle": -1.4733614713371908,
+      "end_angle": -1.4659193920592415,
+      "is_full_circle": true,
+      "clockwise": true,
+      "name": null
+    }
+  ],
+  "vertices": [
+    {
+      "x": 1096.6430038687956,
+      "y": 238.28292104576673,
+      "type": "ENDPOINT",
+      "name": null
+    },
+    {
+      "x": 1087.0635894247434,
+      "y": 233.1412874684333,
+      "type": "ENDPOINT",
+      "name": null
+    },
+    {
+      "x": 650.0,
+      "y": 500.0,
+      "type": "INTERSECTION",
+      "name": null
+    },
+    {
+      "x": 850.0,
+      "y": 500.0,
+      "type": "INTERSECTION",
+      "name": null
+    },
+    {
+      "x": 750.0,
+      "y": 276.39320225002103,
+      "type": "INTERSECTION",
+      "name": null
+    },
+    {
+      "x": 750.0,
+      "y": 723.606797749979,
+      "type": "INTERSECTION",
+      "name": null
+    },
+    {
+      "x": 750.0,
+      "y": 500.0,
+      "type": "INTERSECTION",
+      "name": null
+    }
+  ]
+}
